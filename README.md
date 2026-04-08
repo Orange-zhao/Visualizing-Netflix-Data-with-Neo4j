@@ -54,7 +54,7 @@ df = pd.read_csv(r"path/to/netflix_titles.csv")
 Run the pipeline to load all data:
 
 ```bash
-python netflix_graph.py
+python input_data.py
 ```
 
 The script will:
